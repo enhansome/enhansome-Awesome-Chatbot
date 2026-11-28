@@ -6,7 +6,7 @@
 
 Best AI Humanizer Free Online Tools
 
-<https://github.com/lynote-ai/humanize-text> ⭐ 3,455 | 🐛 39 | 🌐 Python | 📅 2026-10-22
+<https://github.com/lynote-ai/humanize-text> ⭐ 3,451 | 🐛 39 | 🌐 Python | 📅 2026-10-22
 
 ### ParlAI
 
@@ -30,7 +30,7 @@ ChatterBot is a machine learning, conversational dialog engine for creating chat
 
 My tensorflow implementation of "A neural conversational model", a Deep learning based chatbot
 
-<https://github.com/Conchylicultor/DeepQA> ⭐ 2,904 | 🐛 93 | 🌐 Python | 📅 2022-12-30
+<https://github.com/Conchylicultor/DeepQA> ⭐ 2,903 | 🐛 93 | 🌐 Python | 📅 2022-12-30
 
 ### neuralconvo
 
@@ -160,4 +160,4 @@ dgk\_lost\_conv 中文对白语料 chinese conversation corpus
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
