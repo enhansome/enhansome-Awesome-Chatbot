@@ -17,11 +17,11 @@
                 "id": 1242316635,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-10-22T09:08:26Z",
+                "last_commit": "2026-11-30T03:43:21Z",
                 "open_issues": 39,
                 "owner": "lynote-ai",
                 "repo": "humanize-text",
-                "stars": 3455,
+                "stars": 3461,
                 "topics": [
                   "ai-humanizer",
                   "ai-humanizer-api",
@@ -98,7 +98,7 @@
                 "open_issues": 85,
                 "owner": "chiphuyen",
                 "repo": "stanford-tensorflow-tutorials",
-                "stars": 10369,
+                "stars": 10368,
                 "topics": [
                   "chatbot",
                   "course-materials",
@@ -264,7 +264,7 @@
                 "open_issues": 2,
                 "owner": "alfredfrancis",
                 "repo": "ai-chatbot-framework",
-                "stars": 2188,
+                "stars": 2189,
                 "topics": [
                   "ai-chatbot",
                   "ai-chatbot-framework",
@@ -557,7 +557,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:14:42.893Z",
+    "last_updated": "2026-12-01T03:45:37.884Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Chatbot Projects,Corpus,Papers,Tutorials.Chinese Chatbot =>:",
