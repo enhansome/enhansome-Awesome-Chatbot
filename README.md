@@ -6,7 +6,7 @@
 
 Best AI Humanizer Free Online Tools
 
-<https://github.com/lynote-ai/humanize-text> ⭐ 3,461 | 🐛 39 | 🌐 Python | 📅 2026-11-30
+<https://github.com/lynote-ai/humanize-text> ⭐ 3,466 | 🐛 39 | 🌐 Python | 📅 2026-11-30
 
 ### ParlAI
 
@@ -54,7 +54,7 @@ tensorflow seq2seq chatbot
 
 A python chatbot framework with Natural Language Understanding and Artificial Intelligence.
 
-<https://github.com/alfredfrancis/ai-chatbot-framework> ⭐ 2,189 | 🐛 2 | 🌐 Python | 📅 2026-11-18
+<https://github.com/alfredfrancis/ai-chatbot-framework> ⭐ 2,190 | 🐛 2 | 🌐 Python | 📅 2026-12-01
 
 ### DeepChatModels
 
@@ -92,7 +92,7 @@ A chatbot based on seq2seq architecture done with tensorflow.
 
 基於向量匹配的情境式聊天機器人
 
-<https://github.com/zake7749/Chatbot> ⭐ 905 | 🐛 1 | 🌐 Python | 📅 2024-10-18
+<https://github.com/zake7749/Chatbot> ⭐ 906 | 🐛 1 | 🌐 Python | 📅 2024-10-18
 
 ### chatbot-zh-torch7
 
@@ -160,4 +160,4 @@ dgk\_lost\_conv 中文对白语料 chinese conversation corpus
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
